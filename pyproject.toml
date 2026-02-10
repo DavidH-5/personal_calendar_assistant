@@ -1,0 +1,15 @@
+[project]
+name = "personal-calendar-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "deepagents>=0.3.12",
+    "google-api-python-client>=2.189.0",
+    "google-auth>=2.48.0",
+    "google-auth-oauthlib>=1.2.4",
+    "langchain>=1.2.9",
+    "langgraph>=1.0.8",
+    "trustcall>=0.0.39",
+]

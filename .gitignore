@@ -1,0 +1,6 @@
+# env file
+.env
+__pycache__/
+auth/
+.venv/
+
