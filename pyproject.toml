@@ -6,10 +6,13 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "deepagents>=0.3.12",
+    "dotenv>=0.9.9",
     "google-api-python-client>=2.189.0",
     "google-auth>=2.48.0",
     "google-auth-oauthlib>=1.2.4",
     "langchain>=1.2.9",
+    "langchain-openai>=1.1.8",
     "langgraph>=1.0.8",
+    "rich>=14.3.2",
     "trustcall>=0.0.39",
 ]

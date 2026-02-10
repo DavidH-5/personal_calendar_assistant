@@ -28,7 +28,8 @@ from langchain.tools.tool_node import ToolCallRequest
 from deepagents.backends import FilesystemBackend
 from deepagents import create_deep_agent
 
-from trustcall import create_extractor
+from dotenv import load_dotenv, find_dotenv
+load_dotenv(find_dotenv())
 
 
 # %%
